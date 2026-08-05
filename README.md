@@ -24,14 +24,6 @@ A lightweight Python application that detects human faces in real-time using Ope
    git clone [https://github.com/Asfahany/face-detection-opencv.git](https://github.com/Asfahany/face-detection-opencv.git)
    cd face-detection-opencv
 
-   Install dependencies:
-   pip install -r requirements.txt
-
-   Run the script:
-   python main.py
-
-   Press q on your keyboard to exit the application window.
-
 ---
 
 ### Ringkasan 3 File Utama di Repository `face-detection-opencv`:
