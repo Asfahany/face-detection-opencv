@@ -1,4 +1,3 @@
-# face-detection-opencv
 # 👁️ Real-time Face Detection using OpenCV
 
 A lightweight Python application that detects human faces in real-time using OpenCV's Haar Cascade classifier.
